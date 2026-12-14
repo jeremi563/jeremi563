@@ -7,7 +7,7 @@
 ### Full-Stack Software Developer | Backend Engineering | Software Systems
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=198754&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Developer;Backend+Engineering+Enthusiast;Building+Scalable+Software+Systems;Exploring+AI+%26+Software+Architecture;Always+Learning.+Always+Building." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=198754&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Developer;Backend+API+Developer;Software+Systems+Engineer;Open+Source+Contributor;Exploring+AI+%26+Software+Architecture;Always+Learning.+Always+Building." alt="Typing SVG"/>
 </p>
 
 Building practical software solutions through clean code, thoughtful architecture, and reliable APIs.
@@ -30,14 +30,15 @@ Building practical software solutions through clean code, thoughtful architectur
 
 ## 👨‍💻 About Me
 
-I'm a  **Software Engineer** in **Kenya**, passionate about building reliable software systems and solving real-world problems through technology.
+I'm a **Software Engineering student** and **full-stack developer** in **Kenya**, passionate about building reliable software systems that solve real-world problems.
 
-My primary interests are **full-stack development, backend engineering, database design, and REST API development**.
+My primary interests are **full-stack development, backend engineering, database design, and REST API development**. I have experience building full-stack applications, contributing to collaborative software projects, and contributing to open source.
 
-- 🎓 Software Engineering student at Kisii University
+- 🎓 Studying Software Engineering at Kisii University
 - 💼 Contributing to software development at **Terrasept Solutions Ltd**
 - 🚀 Building backend APIs and scalable application systems
 - 🌱 Exploring system design, software architecture, and application security
+- 🎯 **Open to industrial attachment opportunities**
 - 🤝 Open to meaningful collaborations and open-source contributions
 
 > **Engineering philosophy:** Build software that is maintainable, reliable, and useful.
@@ -76,11 +77,31 @@ My primary interests are **full-stack development, backend engineering, database
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
-| **DairyHub** | AI-powered livestock management built during Gusii Innovation Week 2026: animal health monitoring, AI-assisted triage, veterinary case management, multilingual farmer support | React, TypeScript, Node.js, Gemini API, PostgreSQL | [Code](https://github.com/GIW2026Hackathon/DairyHub) |
-| **Peylora** | M-Pesa payments platform with Daraja API and STK Push, invoice management, transaction tracking and analytics | React, Node.js, PostgreSQL, Redis, Supabase | [Live](https://peylora-system.vercel.app) · [Code](https://github.com/jeremi563/peylora-system) |
-| **Elimu** | Senior school management system for Kenyan CBE: backend modules, database design, API contracts, academic, student, staff and admissions management | TypeScript, Node.js, PostgreSQL, Prisma, Redis | [Code](https://github.com/okech-michael/ELIMU) |
-| **CodeAlpha E-Commerce** | E-commerce app built during the CodeAlpha internship: backend API, product and database management, deployment | Node.js, Express.js, PostgreSQL, Prisma | [Live](https://codealpha-ecommerce-id4j.onrender.com) · [Code](https://github.com/jeremi563/CodeAlpha_Ecommerce) |
-| **CodeAlpha Social Media** | Mini social network: authentication, profiles, posts, likes, comments, follow/unfollow | Node.js, Express.js, MongoDB, JavaScript | [Live](https://codealpha-socialmediaplatform-5skd.onrender.com) · [Code](https://github.com/jeremi563/CodeAlpha_SocialMediaPlatform) |
+| **AlamaTrack**<br/>Missing Marks Management System | University examination and missing-marks platform with student, lecturer, administrator and COD workflows, GPS-verified attendance, mark correction workflows and role-based access control | React, Node.js, Express.js, Prisma, PostgreSQL | [Live](https://alamatrack.vercel.app/) · [Code](https://github.com/jeremi563/missing-marks-management-system) |
+| **DairyHub**<br/>Smart Dairy Farming Platform | Built during the Gusii Innovation Week 2026 Hackathon: livestock health monitoring, AI-assisted health assessment, veterinary case management, nearby vet discovery, and Kiswahili and Ekegusii support | React, TypeScript, Node.js, Gemini API, PostgreSQL | [Code](https://github.com/GIW2026Hackathon/DairyHub) |
+| **Peylora**<br/>M-Pesa Payment Platform | Daraja API and STK Push payment collection, invoice management, idempotent payment APIs, transaction tracking, reconciliation and analytics | React, Node.js, PostgreSQL, Redis, Supabase, Daraja API | [Live](https://peylora-system.vercel.app) · [Code](https://github.com/jeremi563/peylora-system) |
+| **DASPAR Sounds & Entertainment**<br/>*Contributor* | Contributed backend APIs for products, services, orders, customer enquiries, notifications, reporting, audit logging and media management | Node.js, Express.js, PostgreSQL, JavaScript, Cloudinary | [Live](https://daspar-sounds-and-entertainment.onrender.com) · [Code](https://github.com/gfmwangi/daspar-sounds-and-entertainment) |
+| **CampusStay**<br/>Hostel Booking System | Hostel and room discovery, availability and booking management, session-based authentication, atomic booking and payment obligation workflows, and M-Pesa integration | React, Node.js, Express.js, PostgreSQL, Docker, Daraja API | [Code](https://github.com/jeremi563/hostel-booking-system) |
+| **Elimu**<br/>*Contributor* | School management system for Kenyan CBE senior schools: backend modules, database design and API contracts for academics, students, staff and admissions | TypeScript, Node.js, PostgreSQL, Prisma, Redis | [Code](https://github.com/okech-michael/ELIMU) |
+
+---
+
+## 🎓 CodeAlpha Projects
+
+*Completed during my CodeAlpha internship (October–November 2026).*
+
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **E-Commerce Platform** | Product management, backend REST APIs, database integration and deployment | Node.js, Express.js, PostgreSQL, Prisma | [Live](https://codealpha-ecommerce-id4j.onrender.com) · [Code](https://github.com/jeremi563/CodeAlpha_Ecommerce) |
+| **Social Media Platform** | Authentication, user profiles, posts, likes, comments and follow/unfollow | Node.js, Express.js, MongoDB, JavaScript | [Live](https://codealpha-socialmediaplatform-5skd.onrender.com) · [Code](https://github.com/jeremi563/CodeAlpha_SocialMediaPlatform) |
+
+---
+
+## 🌍 Open Source Contributions
+
+### [GCHQ CyberChef](https://github.com/gchq/CyberChef)
+
+Worked on an image-format conversion issue and submitted a fix that correctly slices the underlying `ArrayBuffer`. · [View pull request](https://github.com/gchq/CyberChef/pull/2970)
 
 ---
 
@@ -139,7 +160,7 @@ My primary interests are **full-stack development, backend engineering, database
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, collaborating on innovative projects, and contributing to meaningful software solutions.
+I'm always interested in connecting with developers, collaborating on innovative projects, and contributing to meaningful software solutions. If you're offering an industrial attachment, I'd be glad to hear from you.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dev-obed">
